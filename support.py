@@ -15,8 +15,8 @@ from dotenv import load_dotenv
 
 # Load environment
 load_dotenv()
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_CHAT_ID_RAW = os.getenv("ADMIN_CHAT_ID", "").strip()
+BOT_TOKEN = os.getenv("8305603845:AAE5hEHDbuhjWHTF3wj_m6y7xR2DK11FelU", "").strip()
+ADMIN_CHAT_ID_RAW = os.getenv("4916379829", "").strip()
 
 if not BOT_TOKEN:
     raise RuntimeError("BOT_TOKEN is not set. Put it in .env")
@@ -181,3 +181,4 @@ if __name__ == "__main__":
         asyncio.run(main())
     except (KeyboardInterrupt, SystemExit):
         logger.info("Bot stopped")
+
